@@ -1,9 +1,20 @@
 {
   "name": "Tomball Mobile Car Detailing Pros",
-  "short_name": "Tomball Mobile Car Detailing Pros",
+  "short_name": "Tomball Detailing",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0d2228",
-  "theme_color": "#0d2228",
-  "icons": []
+  "background_color": "#F6F1E7",
+  "theme_color": "#2F4A36",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
 }

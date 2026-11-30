@@ -1,16 +1,3 @@
-# Launch asset sources
+# Website image sources — Tomball Mobile Car Detailing Pros
 
-All photographs are licensed stock used to illustrate detailing context. They do not depict Tomball Mobile Car Detailing Pros staff, customers, customer vehicles, or completed Tomball Mobile Car Detailing Pros work.
-
-- Hero chrome detail: https://www.pexels.com/photo/30767229/
-- Wheel rinse: https://www.pexels.com/photo/car-wheel-washing-with-water-jet-4876678/
-- Interior care: https://unsplash.com/photos/a-man-is-cleaning-a-cars-interior-yYWcUfPSXoM
-- Panel reflection: https://www.pexels.com/photo/person-polishing-the-surface-of-a-car-14615262/
-- Hand wash: https://www.pexels.com/photo/person-washing-car-with-soap-and-sponge-29922283/
-- Panel polish: https://www.pexels.com/photo/auto-detailing-professional-polishing-car-37809558/
-- Dashboard care: https://www.pexels.com/photo/crop-person-wiping-modern-car-panel-4218867/
-- Seat care: https://www.pexels.com/photo/5233285/
-- Pexels license: https://www.pexels.com/license/
-- Unsplash license: https://unsplash.com/license
-
-The Tomball Mobile Car Detailing Pros inspection-beam logo is an original SVG created for this site. Local Archivo Black, Manrope, and IBM Plex Mono files are distributed under their Google Fonts open licenses: https://fonts.google.com/
+All photos are Pexels stock photos (https://www.pexels.com/license/), taken from this business's own GMB pack (see SOURCES.txt). They illustrate the service only and do not show this business's customers, vehicles or staff. The logo and favicon are original SVGs made for this site.
