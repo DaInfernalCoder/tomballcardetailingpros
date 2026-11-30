@@ -1,0 +1,9 @@
+{
+  "name": "Tomball Mobile Car Detailing Pros",
+  "short_name": "Tomball Mobile Car Detailing Pros",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d2228",
+  "theme_color": "#0d2228",
+  "icons": []
+}
