@@ -19,11 +19,19 @@ Stock imagery is illustrative, not this business's work. No reviews, certificati
 - [x] Domain registered, zone created, nameservers saved
 - [x] Phone bought + IVR trigger
 - [x] Site built from live family
-- [ ] Repo pushed + Actions deploy
-- [ ] Custom domains attached
-- [ ] Scheduler entry + routes + deploy
-- [ ] GMB pack (GMB-INFO.txt, logo, covers, photos, SOURCES.txt)
-- [ ] Review Kit addresses + Make queue
+- [x] Repo pushed + Actions deploy
+- [x] Custom domains attached
+- [x] Scheduler entry + routes + deploy
+- [x] GMB pack (GMB-INFO.txt, logo, covers, photos, SOURCES.txt)
+- [x] Review Kit addresses + Make queue
+
+- [ ] Mailbox info@ (run `_GMB Operations/mailbox-setup/finish-mailboxes-2026-11-29.sh`), then paste sheet D49:D52
+- [ ] Google profile: pick account in /make → Mark completed → paste Maps link (worker activates)
+
+## State (2026-11-29)
+Custom domain, HTTPS, www→apex 308 and /scheduling verified live 2026-11-29.
+Fallback: https://tomballcardetailingpros.sumit-gmb-sites.workers.dev
+Make queue: pending, unassigned; sheet Car Detailing tab synced. Scheduler + server sync updated (mailbox password pending).
 
 ## Next action
-Push repo and attach custom domains.
+Owner runs the mailbox script; then create the GBP from GMB-INFO.txt and finish in /make.
