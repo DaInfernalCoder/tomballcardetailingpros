@@ -6,7 +6,7 @@ Launch Tomball Mobile Car Detailing Pros (planned on gmbreview.shop/map) with it
 ## Confirmed
 - Service: Mobile Car Detailing, Tomball, Texas
 - Domain: `tomballcardetailingpros.us` (Spaceship, 1 year, auto-renew off, registered 2026-11-29, `.us` WHOIS public)
-- Phone: `+1 346-646-3787` (GHL, routed to IVR `sumit- mobile car detailing`)
+- Phone: `+1 346-614-5215` (GHL, routed to IVR `sumit- mobile car detailing`)
 - Address: `1225 Alma St, Tomball, TX 77375`
 - Booking: https://tomballcardetailingpros.us/scheduling (Worker `gmb-scheduler`)
 - Cloudflare zone: nameservers hasslo/vivienne.ns.cloudflare.com saved at Spaceship
